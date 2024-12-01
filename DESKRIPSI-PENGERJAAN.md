@@ -154,7 +154,7 @@ document.getElementById("testButton").addEventListener("click", () => {
 ```
 
 5. Image.png
-![image](https://github.com/user-attachments/assets/c36a6a0c-4d28-4d08-9e82-5bb6350e5f22)
+!! [image](https://github.com/user-attachments/assets/c36a6a0c-4d28-4d08-9e82-5bb6350e5f22)
 
 ## Cara Menjalankan
 
