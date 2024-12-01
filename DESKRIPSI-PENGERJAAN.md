@@ -12,7 +12,8 @@ Menggunakana NGINX sebagai web server untuk mengakses HTTP/1.1, HTTP/2, dan HTTP
 1. File Docker
 buat direktori baru dengan label docker atau lain sebagainya, kemudian di dalam direktori itu buat file `docker-compose.yml`, dengan konfigurasi:
 
-```
+```Python
+
 version: '3.8'
 services:
   web:
@@ -30,7 +31,7 @@ services:
 
 Buat file `default.conf` di dalam direktori `conf.d`:
 
-```
+```Python
 server {
    listen 80; # HTTP/1.1
    listen 443 ssl http2; # HTTP/2
@@ -50,14 +51,16 @@ server {
 3. Buat Sertifikasi SSL
 Buat sertifikat SSL untuk mendukung HTTPS:
 
-```
+```Python
+
 mkdir certs
 openssl req -x509 -newkey rsa:2048 -keyout certs/server.key -out certs/server.crt -days 365 -nodes
+
 ```
 
 4. Mengaktifkan firewall
 
-```
+```Python
 ufw enable
 ufw allow 80
 ufw allow 443
@@ -69,14 +72,14 @@ Berikut adalah contoh sederhana dari sebuah halaman HTML yang berisi CSS, JavaSc
 
 1. Buat Folder Project
 
-```
+```Python
 $ cd /var/www && mkdir project_http
 $ cd project_http
 ```
 
 2. Buat index HTML
 buat index untuk menghubungkan CSS,Javascript, dan image
-```
+```Python
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -100,7 +103,7 @@ buat index untuk menghubungkan CSS,Javascript, dan image
 
 3. CSS
 
-```
+```Python
 body {
     font-family: Arial, sans-serif;
     text-align: center;
@@ -145,7 +148,7 @@ h1 {
 
 4. Script.js
 
-```
+```Python
 document.getElementById("testButton").addEventListener("click", () => {
     const description = document.getElementById("description");
     description.textContent = "Anda baru saja mengklik tombol ini!";
@@ -154,7 +157,7 @@ document.getElementById("testButton").addEventListener("click", () => {
 ```
 
 5. Image.png
-!! [image](https://github.com/user-attachments/assets/c36a6a0c-4d28-4d08-9e82-5bb6350e5f22)
+<img src="https://github.com/user-attachments/assets/c36a6a0c-4d28-4d08-9e82-5bb6350e5f22" width=30% height=30%>
 
 ## Cara Menjalankan
 
