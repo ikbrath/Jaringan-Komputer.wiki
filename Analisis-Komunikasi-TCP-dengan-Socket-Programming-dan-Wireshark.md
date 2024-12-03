@@ -1,4 +1,4 @@
-# TCP dan Socket Programming TCP 
+# TCP dan Socket Programming 
 Pengenalan TCP dan Socket Programming TCP (Transmission Control Protocol) adalah protokol transport yang andal dalam model OSI, digunakan untuk mengatur komunikasi data antara pengirim dan penerima. Dalam socket programming, TCP digunakan untuk membuat koneksi antara dua perangkat dalam jaringan untuk bertukar data secara real-time.
 
 Socket Programming adalah teknik pemrograman jaringan yang memungkinkan aplikasi untuk berkomunikasi melalui jaringan dengan menggunakan API socket. Dalam konteks TCP, socket dibuat untuk:
