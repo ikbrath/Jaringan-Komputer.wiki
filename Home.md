@@ -14,6 +14,4 @@ Selamat datang di **Wiki Proyek** saya! Di sini, saya telah mendokumentasikan se
 
 - **Ujian Akhir** 🎓: Penjelasan project akhir yang sebagai evaluasi.
 
-Saya berharap dokumentasi ini dapat memberikan gambaran yang jelas tentang perjalanan proyek ini. 📖 Jika Anda memiliki pertanyaan atau masukan, jangan ragu untuk menghubungi saya! 📬
-
 Terima kasih telah mengunjungi wiki ini! Semoga informasi di sini bermanfaat dan memberikan wawasan baru. 🙏
