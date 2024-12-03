@@ -1,16 +1,23 @@
-# Tugas 1 Protocol HTTP.cap
+# TCP dan Socket Programming TCP 
+Pengenalan TCP dan Socket Programming TCP (Transmission Control Protocol) adalah protokol transport yang andal dalam model OSI, digunakan untuk mengatur komunikasi data antara pengirim dan penerima. Dalam socket programming, TCP digunakan untuk membuat koneksi antara dua perangkat dalam jaringan untuk bertukar data secara real-time.
 
-HTTP (HyperText Transfer Protocol) adalah protokol yang digunakan untuk mengirimkan data di web, memungkinkan komunikasi antara klien (misalnya, browser web) dan server. File http.cap adalah file tangkapan network (network capture) yang berisi data HTTP dalam bentuk paket yang dapat dianalisis, seperti menggunakan Wireshark atau alat lain. Berikut adalah penjelasan detail mengenai cara kerja protokol HTTP dan aspek teknisnya:
+Socket Programming adalah teknik pemrograman jaringan yang memungkinkan aplikasi untuk berkomunikasi melalui jaringan dengan menggunakan API socket. Dalam konteks TCP, socket dibuat untuk:
+
+Server: Mendengarkan koneksi dari client.
+Client: Memulai koneksi ke server.
+enggunakan Wireshark atau alat lain. Berikut adalah penjelasan detail mengenai cara kerja protokol HTTP dan aspek teknisnya:
 
 # Daftar isi
-* Cara kerja HTTP dan Socket
-* Hasil pengerjaan HTTP
+* Cara kerja TCP dan Socket
+* Hasil pengerjaan 
 * Capture wireshark
 
-# Cara kerja HTTP dan Socket
-* HTTP (Hypertext Transfer Protocol) adalah protokol berbasis teks yang bekerja pada lapisan aplikasi dalam model referensi OSI. Protokol ini digunakan untuk pertukaran data antara klien, seperti browser web, dan server yang menyediakan sumber daya, seperti halaman web. Proses komunikasi dimulai ketika klien mengirimkan permintaan (request) ke server, yang kemudian merespons dengan data yang diminta. Koneksi antara klien dan server dibuat melalui soket TCP, di mana port 80 digunakan untuk komunikasi HTTP standar, sementara port 443 digunakan untuk HTTPS yang aman, yang mengenkripsi data menggunakan SSL/TLS untuk melindungi informasi yang dipertukarkan. Dalam konteks ini, HTTP mengatur format pesan, struktur komunikasi, dan bagaimana data dipindahkan antara sistem di internet.
-* Socket memulai proses ketika klien membuka soket TCP yang menghubungkan ke alamat IP server pada port yang telah ditentukan, lalu mengirimkan permintaan HTTP. Koneksi TCP ini dilakukan dengan menggunakan mekanisme three-way handshake, yang terdiri dari tiga langkah: pertama, klien mengirimkan segmen SYN untuk memulai koneksi; kedua, server merespons dengan segmen SYN-ACK sebagai tanda persetujuan; dan ketiga, klien mengirimkan segmen ACK untuk menyelesaikan proses negosiasi dan membentuk koneksi yang stabil. Setelah koneksi terbentuk, data dapat dipertukarkan antara klien dan server.
-* Pada HTTP/1.1, koneksi tetap terbuka untuk memungkinkan komunikasi yang lebih efisien, sementara HTTP/2 dan HTTP/3 memiliki pengelolaan koneksi yang lebih canggih dan paralel.
+# Cara kerja TCP dan Socket
+* Cara Kerja TCP
+TCP (Transmission Control Protocol) adalah protokol yang digunakan untuk menyediakan komunikasi jaringan yang andal. Koneksi diawali dengan proses 3-way handshake, yaitu client mengirim SYN (synchronize), server merespons dengan SYN-ACK, dan client mengonfirmasi dengan ACK untuk membangun koneksi. Setelah koneksi terjalin, data ditransfer dalam bentuk segmen yang diberi nomor urut dan dikonfirmasi oleh penerima dengan ACK. Jika ACK tidak diterima, pengirim akan mengulangi pengiriman segmen. Penutupan koneksi dilakukan melalui 4-step closure, di mana masing-masing pihak saling mengirim FIN dan ACK untuk memastikan koneksi berakhir dengan benar.
+
+* Cara Kerja Socket Programming
+Socket programming adalah teknik untuk membuat aplikasi jaringan yang dapat berkomunikasi menggunakan TCP atau UDP. Pada server, socket dibuat dengan fungsi socket(), kemudian diikat ke alamat IP dan port tertentu menggunakan bind(). Server mendengarkan koneksi dengan listen() dan menerima koneksi client melalui accept(). Di sisi client, socket dibuat dengan socket() dan menghubungkan diri ke server menggunakan connect(). Setelah koneksi terbentuk, client dan server bertukar data dengan menggunakan fungsi send() dan recv(). Socket programming memungkinkan implementasi komunikasi dua arah yang andal dengan memanfaatkan protokol TCP.
 
 ## Hasil pengerjaan pembuatan server sederhana
 
