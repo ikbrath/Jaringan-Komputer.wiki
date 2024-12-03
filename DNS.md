@@ -25,9 +25,8 @@ Proses kerja DNS melibatkan beberapa langkah berikut:
 
 Berikut adalah diagram alur kerja DNS yang menggambarkan proses resolusi nama domain:
 
-![DNS Flow](https://upload.wikimedia.org/wikipedia/commons/6/63/Dns-resolving.svg)
+![image width = 30%](https://github.com/user-attachments/assets/d9573fb4-a258-4975-a4d4-6c3124fdae2e)
 
-Sumber: [Wikipedia](https://en.wikipedia.org/wiki/Domain_Name_System)
 
 ## Tipe Record DNS
 
