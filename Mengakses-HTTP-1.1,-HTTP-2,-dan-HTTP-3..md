@@ -177,7 +177,7 @@ Gunakan Chrome atau browser lain yang mendukung HTTP/2 dan HTTP/3.
 
 # Hasil 
 
-<img width="50%" alt="http1" src="https://github.com/user-attachments/assets/696c3924-a06a-4ece-975c-d3592b4dbc15">
+<img width="70%" alt="http1" src="https://github.com/user-attachments/assets/696c3924-a06a-4ece-975c-d3592b4dbc15">
 
-<img width="50%" alt="http2" src="https://github.com/user-attachments/assets/aefd4820-a74d-4adb-b79c-71b3d1d6a55c">
+<img width="70%" alt="http2" src="https://github.com/user-attachments/assets/aefd4820-a74d-4adb-b79c-71b3d1d6a55c">
 
