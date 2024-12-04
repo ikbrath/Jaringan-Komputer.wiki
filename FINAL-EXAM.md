@@ -26,6 +26,7 @@ Answer the following questions for the TCP segments:
 <a> Answer: 
 
 ![image](https://github.com/user-attachments/assets/8dffc449-0ec4-47c9-a0cf-2d6c59a5b6d0)
+![image](https://github.com/user-attachments/assets/d076723e-faf1-4751-8cf6-7bc87c36623e)
 
 - Sequence number of the TCP SYN segment is used to initiate the TCP connection between the client computer and gaia.cs.umass.edu. The value is 0 in this trace. 
 - Sequence Number: A sequence number of 0 on a SYN packet indicates that this is the beginning of a sequence of bytes to be sent.
