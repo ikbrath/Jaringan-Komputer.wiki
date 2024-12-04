@@ -27,6 +27,18 @@ Berikut adalah diagram alur kerja DNS yang menggambarkan proses resolusi nama do
 
 ![image width = 30%](https://github.com/user-attachments/assets/d9573fb4-a258-4975-a4d4-6c3124fdae2e)
 
+![image](https://github.com/user-attachments/assets/91128735-d0c4-4400-917e-4cb78a333416)
+
+- 1 PC meminta server rekursif untuk nama domain www.google.com.
+- 2 Server rekursif menanyakan alamat IP untuk TLD .com ke server root.
+- 3 Server root merespons server nama rekursif dengan alamat IP TLD .com.
+- 4 Server nama rekursif menanyakan alamat IP server nama otoritatif google.com ke TLD .com.
+- 5 TLD .com kembali dengan alamat IP server nama otoritatif google.com.
+- 6 Server rekursif menanyakan alamat IP dari www.google.com.
+- 7 Server nama otoritatif mengembalikan alamat IP www.google.com ke server nama rekursif.
+- 8 Server rekursif mengirimkan alamat IP www.google.com ke PC.
+- 9 PC menanyakan alamat IP dari www.google.com.
+
 
 ## Tipe Record DNS
 
